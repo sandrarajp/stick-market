@@ -1,8 +1,7 @@
 # 📊 Customer Segmentation & Strategic Expansion – Sticks Kebob Shop
 A complete marketing analytics project applying **K‑Means clustering**, **segment profiling**, and **location analysis** to recommend the best expansion strategy for Sticks Kebob Shop.
 <img width="839" height="476" alt="Screenshot 2026-03-07 175428" src="https://github.com/user-attachments/assets/96dfc791-c241-41b4-8e2f-f5b8d1092460" />
-<img width="1010" height="641" alt="Screenshot 2026-03-07 175414" src="https://github.com/user-attachments/assets/35878b77-8a8e-4c54-9095-209dbc14144f" />
-<img width="820" height="523" alt="Screenshot 2026-03-07 175442" src="https://github.com/user-attachments/assets/8bb77712-593e-4d04-81e8-05fb3e03f3e3" />
+
 
 ---
 
@@ -206,4 +205,3 @@ Four locations (A–D) compared using:
 - 📂 Portfolio:[https://sandra-zvtm.vercel.app/]
 
 
-Just tell me what you’d like to add next.
